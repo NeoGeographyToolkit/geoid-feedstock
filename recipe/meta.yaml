@@ -7,10 +7,10 @@ package:
 source:
   fn: geoids.tgz
   url: https://github.com/NeoGeographyToolkit/StereoPipeline/releases/download/geoid2.0/geoids.tgz
-  sha256: 0ae08cb83f042d0ee078fb4ec0f895fe99c6b4b026fae72fa531d9b98186ba6d
+  sha256: c88cddb6029a78be63e19bb194a474815635aa4f3e6f55f8bcf15a924136c9b9
 
 build:
-  number: 0
+  number: 5
   string: ngt3.8.0_{{ target_platform | replace("-", "_") }}_{{ PKG_BUILDNUM }}
   skip: true  # [win]
 
